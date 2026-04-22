@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+
+# Firebase
+firebase-service-account.json
+**/firebase-service-account.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.cursor/rules/openmemory.mdc
+.vscode/
+.idea/
+
+# Drizzle
+backend/drizzle/*.sql
+
+# Logs
+*.log
+npm-debug.log*
